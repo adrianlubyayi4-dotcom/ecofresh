@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Shop fresh fruits and vegetables.">
+        <title>Products | EcoFresh Organics</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html">
+                <img class="logo" src="images/logo.svg" alt="EcoFresh Organics logo">
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+            <nav class="nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a class="active" href="products.html">Products</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+<main class="container section">
+    <div class="section-heading">
+        <span class="eyebrow">FRESH FROM THE FARM</span>
+        <h1>Our Products</h1><p>Choose your favourite fresh fruits and vegetables.</p>
+    </div><div class="shop-layout">
+        <section class="product-grid" aria-label="Available products">
+<article class="product-card"><img src="images/apples.svg" alt="Fresh apples">
+    <div class="product-info">
+        <h3>Apples</h3>
+        <p class="price">UGX 3,000</p>
+        <button class="btn add-to-cart" data-name="Apples" data-price="3000">Add to Cart</button>
+    </div>
+</article>
+<article class="product-card">
+    <img src="images/bananas.svg" alt="Fresh bananas">
+    <div class="product-info">
+        <h3>Bananas</h3>
+        <p class="price">UGX 2,000</p>
+        <button class="btn add-to-cart" data-name="Bananas" data-price="2000">Add to Cart</button>
+    </div>
+</article>
+<article class="product-card">
+    <img src="images/tomatoes.svg" alt="Fresh tomatoes">
+    <div class="product-info">
+        <h3>Tomatoes</h3>
+        <p class="price">UGX 1,500</p>
+        <button class="btn add-to-cart" data-name="Tomatoes" data-price="1500">Add to Cart</button>
+    </div>
+</article>
+<article class="product-card">
+    <img src="images/mangoes.svg" alt="Fresh mangoes">
+    <div class="product-info"><h3>Mangoes</h3>
+        <p class="price">UGX 2,500</p>
+        <button class="btn add-to-cart" data-name="Mangoes" data-price="2500">Add to Cart</button>
+    </div>
+</article>
+<article class="product-card">
+    <img src="images/spinach.svg" alt="Fresh spinach">
+    <div class="product-info">
+        <h3>Spinach</h3>
+        <p class="price">UGX 1,000</p>
+        <button class="btn add-to-cart" data-name="Spinach" data-price="1000">Add to Cart</button>
+    </div>
+</article>
+<article class="product-card">
+    <img src="images/carrots.svg" alt="Fresh carrots">
+    <div class="product-info">
+        <h3>Carrots</h3>
+        <p class="price">UGX 2,000</p>
+        <button class="btn add-to-cart" data-name="Carrots" data-price="2000">Add to Cart</button>
+    </div>
+</article>
+</section>
+<aside class="cart-panel">
+    <div class="cart-heading">
+        <h2>🛒 Shopping Cart</h2>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+    <p class="cart-hint">Your selected items appear here.</p>
+    <div id="cartItems" aria-live="polite">
+        <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">UGX 0</strong>
+    </div>
+    <button class="btn btn-outline full-width" id="clearCart" type="button">Clear Cart</button>
+    <p class="small-note">Prices are in Uganda Shillings (UGX).</p>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© <span class="year">
+
+        </span> EcoFresh Organics. All rights reserved.</p><p>LUBYAYI ADRIAN. BACS/26D/U/A0004</p></div></footer><script src="script.js"></script></body></html>
